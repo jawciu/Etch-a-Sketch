@@ -80,11 +80,11 @@ btnClear.addEventListener('click', clear);
 const slider = document.getElementById("myRange");
 const output = document.getElementById("dimensions-output");
 let defaultDimension = slider.value;
-output.innerHTML = defaultDimension + "x" + defaultDimension;
+output.textContent = defaultDimension + "x" + defaultDimension;
 
 slider.oninput = function() {
   let dimension = this.value;
-  output.innerHTML = dimension + "x" + dimension;
+  output.textContent = dimension + "x" + dimension;
 }
 
 slider.addEventListener('mouseup', function() {
